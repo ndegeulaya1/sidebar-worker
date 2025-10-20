@@ -5,6 +5,11 @@
     { "path": "./tsconfig.cloudflare.json" }
   ],
   "compilerOptions": {
+  "paths": {
+  "@/*": ["./app/*"],
+  "@components/*": ["./components/*"]
+},
+
     "checkJs": true,
     "verbatimModuleSyntax": true,
     "skipLibCheck": true,
